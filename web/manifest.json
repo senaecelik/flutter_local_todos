@@ -1,11 +1,11 @@
 {
-    "name": "flutter_local_todos",
-    "short_name": "flutter_local_todos",
+    "name": "Todos",
+    "short_name": "Todos",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "description": "Offline todo list with local storage.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
